@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.CoachingCenter" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#1E5AA8</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+    </style>
+</resources>
