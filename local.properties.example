@@ -1,0 +1,13 @@
+# Copy this file to local.properties (it is git-ignored) and edit.
+# sdk.dir is added automatically by Android Studio.
+
+# YOUR master/admin password. Only you (the seller) should know it.
+master.password=ChangeThisMasterPassword!
+# Any random text; changing it changes the stored hash.
+master.salt=put-some-random-text-here
+
+# Optional: release signing (otherwise release APK uses the debug key)
+#release.keystore=C:/keys/coaching.jks
+#release.storePassword=...
+#release.keyAlias=...
+#release.keyPassword=...
